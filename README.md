@@ -142,7 +142,7 @@ MRR is averaged over both retrieval directions for 2,500 training pairs; `n` is 
 | SigLIP 2, chunk-mean | 0.158 | 0.175 | 0.177 | — | 0.166 | 0.171 |
 | BGE-M3, text–table | 0.424 | 0.445 | 0.450 | 0.454 | 0.458 | — |
 
-The paper reports batch size 16 for the text–table sweep and 32 for the others. The saved 27B notebook configures 32 but skips completed runs, so the batch size used for those recorded results is unconfirmed. The SigLIP 2 chunk-mean all-layer result is labelled `n=16` in the historical results; it unfroze all 12 available layers ([notebook](4.Finetuning/27D.textimage_SigLIP%28mean-pooled%29_unfronzen_layers.ipynb)).
+The paper reports batch size 16 for the text–table sweep and 32 for the others.  The SigLIP 2 chunk-mean all-layer result is labelled `n=16` in the historical results; it unfroze all 12 available layers ([notebook](4.Finetuning/27D.textimage_SigLIP%28mean-pooled%29_unfronzen_layers.ipynb)).
 
 ### Citrus case study (paper Table 5)
 
